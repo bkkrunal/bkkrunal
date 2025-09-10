@@ -1,10 +1,10 @@
-## Hi there 👋
+## Hi there 👋 I'm Krunal Bhongade  
 
 <!--
 **bkkrunal/bkkrunal** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 -->
 
-# Hi 👋, I'm Krunal Bhongade  
+
 
 A passionate **Electronics & Embedded Systems Engineer** from India, building products from idea → PCB → firmware → deployment.  
 Founder of **SMARK Automations** 🏭 (electronics design & manufacturing).  
@@ -33,7 +33,6 @@ Founder of **SMARK Automations** 🏭 (electronics design & manufacturing).
 
 ![trophy](https://github-profile-trophy.vercel.app/?username=bkkrunal&theme=onedark)
 
-![Profile views](https://komarev.com/ghpvc/?username=bkkrunal&color=blue)
 
 
 
